@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal">
+
+    <RadioGroup
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/rbfemme"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Femme"
+            android:checked="true" />
+
+        <RadioButton
+            android:id="@+id/rbhome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Homme" />
+    </RadioGroup>
+
+    <EditText
+        android:id="@+id/etpoid"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Saisir le poids"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/ettaille"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Saisir la taille"
+        android:inputType="number" />
+
+    <EditText
+        android:id="@+id/etage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Saisir votre âge"
+        android:inputType="number" />
+
+    <Button
+        android:id="@+id/bt_calc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Calculer"
+        android:layout_marginTop="16dp" />
+
+    <ImageView
+        android:id="@+id/iv_profil"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_marginTop="20dp"
+        android:src="@mipmap/ic_launcher"
+        android:contentDescription="image profil" />
+
+    <TextView
+        android:id="@+id/lblIMG"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Résultat IMG"
+        android:textSize="20sp"
+        android:layout_marginTop="16dp" />
+
+</LinearLayout>
